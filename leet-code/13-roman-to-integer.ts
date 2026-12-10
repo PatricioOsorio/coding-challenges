@@ -11,40 +11,21 @@ const NUMBERS: Record<string, number> = {
 };
 
 function canSubtract(current: string, next: string): boolean {
-  switch (true) {
-    case current === 'I' && next === 'V':
-    case current === 'I' && next === 'X':
-    case current === 'X' && next === 'L':
-    case current === 'X' && next === 'C':
-    case current === 'C' && next === 'D':
-    case current === 'C' && next === 'M':
-      return true;
-
-    default:
-      return false;
-  }
+  return NUMBERS[current] < NUMBERS[next];
 }
 
 function romanToInt(s: string): number {
-  let counter: number = 0;
+  let total = 0;
 
-  const letters = s.split('');
+  for (let i = 0; i < s.length; i++) {
+    const current = s[i];
+    const next = s[i + 1];
+    const currentValue = NUMBERS[current];
 
-  for (let i = 0; i < letters.length; i++) {
-    const current = letters[i];
-    const next = letters[i + 1];
-
-    if (!canSubtract(current, next)) {
-      counter += NUMBERS[current];
-      continue;
-    }
-
-    const subtotal = NUMBERS[next] - NUMBERS[current];
-    counter += subtotal;
-    i++;
+    total += canSubtract(current, next) ? -currentValue : currentValue;
   }
 
-  return counter;
+  return total;
 }
 
 console.assert(romanToInt('III') === 3, 'III debe ser 3');
