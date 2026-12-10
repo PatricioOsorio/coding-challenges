@@ -1,3 +1,5 @@
+// https://leetcode.com/problems/palindrome-number/description/
+
 function isPalindrome(x: number): boolean {
   if (x < 0) return false;
 
@@ -10,7 +12,7 @@ function isPalindrome(x: number): boolean {
   return true;
 }
 
-console.log(isPalindrome(121));
-console.log(isPalindrome(-121));
-console.log(isPalindrome(10));
-console.log(isPalindrome(123456));
+console.assert(isPalindrome(121) === true, '121 debe ser true');
+console.assert(isPalindrome(-121) === false, '-121 debe ser false');
+console.assert(isPalindrome(10) === false, '10 debe ser false');
+console.assert(isPalindrome(123456) === false, '123456 debe ser false');
