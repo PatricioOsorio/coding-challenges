@@ -68,6 +68,7 @@ Catálogo de patrones: hash map, two pointers, sliding window, prefix sum, binar
 `TUTOR_MEMORY.md` es la única memoria de revisiones anteriores. Actualízala después de cada revisión, sin preguntar.
 
 - Una fila por ejercicio. En una segunda revisión actualiza la fila, no la dupliques.
+- En `Revisados`, resume en `Nota` (1 frase) dónde se atoró, qué ajuste lo destrabó y qué queda por pulir.
 - Agrega una debilidad solo cuando la veas en el código. Si ya existe, reutiliza su fila.
 - Márcala como `cerrada` cuando el usuario aplique bien el concepto en otro ejercicio.
 
