@@ -1,5 +1,12 @@
 # Memoria del tutor
 
+## Perfil
+
+- **Rol y experiencia:** ~2.5 años como UX Frontend Developer; Ingeniería en Desarrollo y Gestión de Software (~3 años egresado).
+- **Stack actual y base:** TypeScript/JS, React, Angular, TanStack Query, Zustand, MFEs, Tailwind, Node.js; base previa en C#/.NET Core y SQL Server.
+- **Fortalezas:** SOLID, Clean Code, Clean Architecture y patrones de diseño en frontend (no necesita guía básica de TS o estilo).
+- **Foco en este repo:** recuperar fluidez en lógica algorítmica, sintaxis, estructuras de datos, invariantes de loops, casos borde y Big-O tras delegar decisiones en IA/autocompletado; práctica a su ritmo para recuperar criterio (el *porqué* y *cómo*).
+
 ## Debilidades
 
 | Debilidad | Vista en | Estado |
